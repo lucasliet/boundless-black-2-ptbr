@@ -20,7 +20,8 @@ It adapts the safety model of `upgrade-fork` (clean tree, rollback branch + tag,
 - **Never use external LLM API keys** (`GEMINI_API_KEY`, `OPENAI_API_KEY`, `CLAUDE_API_KEY`, etc.) for translation; translate natively
 - **Editorial standard (PT-BR):**
   - Follow the official localization style used in `blackrecomp` / `ai-memory`
-  - Preserve Pokémon species, moves, abilities, items, and proper names unless policy explicitly translates them
+  - Translate moves, abilities, and items, using Pokémon GO PT-BR as the reference and localizing in the same style whatever GO does not have
+  - Preserve Pokémon species and proper names in English; in place names, translate the generic word and keep the name (`Striaton City` → `Cidade de Striaton`)
   - Keep game titles original except `Black`/`White` → `Preto`/`Branco` (e.g., `POKÉMON VERSÃO PRETA E VERSÃO BRANCA`)
   - Site and docs are translated **in place** (no EN/PT-BR language switcher)
 - **Git commits:** Conventional Commits; **never** add AI attribution trailers (`Co-Authored-By:`, etc.)
